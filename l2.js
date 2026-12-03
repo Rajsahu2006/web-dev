@@ -110,3 +110,10 @@ switch (day) {
     console.log("Invalid day");
 }
 
+//example 2
+let marks = 88;
+let grade = marks >= 90 ? "Ä+" : "A";
+
+// this type of conditional statement is called ternary operator. It is a shorthand way of writing an if-else statement. The syntax is: condition ? value_if_true : value_if_false
+
+console.log(grade); // Output: A
